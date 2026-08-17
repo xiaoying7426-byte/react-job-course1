@@ -1,6 +1,8 @@
+
 {
+  "homepage": "https://xiaoying7426-byte.github.io/react-jobs-course",
   "name": "react-jobs-course",
-  "private": true,
+  "private": false,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
