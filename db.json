@@ -85,32 +85,18 @@
       }
     },
     {
-      "title": "jdvd",
-      "type": "Part-Time",
-      "location": "ahindjfyh",
-      "description": "ahnjmhiyyeuwh",
-      "salary": "64040",
-      "company": {
-        "name": "a,bfbj fh",
-        "description": "asfkbwugbjs",
-        "contactEmail": "han@gmail.com",
-        "contactPhone": "anjdhy8hwejn"
-      },
-      "id": "1786700410233"
-    },
-    {
-      "title": "Quality Han",
+      "title": "Quality Professor",
       "type": "Part-Time",
       "location": "Mandalay",
-      "description": "I am jenius",
-      "salary": "99000000",
+      "description": "Create responsive interfaces and reusable React components for web applications.",
+      "salary": "1000$K-2000$K",
       "company": {
-        "name": "NEXA",
-        "description": "HI",
-        "contactEmail": "han@gmail.com",
-        "contactPhone": "0998761345"
+        "name": "Hann Quality Company",
+        "description": "We are family.",
+        "contactEmail": "qualityhan@gmail.com",
+        "contactPhone": "09-773172869"
       },
-      "id": "1786937120802"
+      "id": "1787021912676"
     }
   ]
 }
